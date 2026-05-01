@@ -1,0 +1,94 @@
+Digitisation Station Dashboard - File Inventory
+===============================================
+
+CORE APPLICATION
+----------------
+src/App.jsx                  - Main React component (all equipment guides, workflows, translation)
+src/main.jsx                 - React entry point
+index.html                   - HTML shell
+
+CONFIGURATION
+--------------
+package.json                 - Node.js dependencies (React, Vite)
+vite.config.js              - Vite build configuration
+.gitignore                   - Files to exclude from Git
+
+DOCUMENTATION
+--------------
+README.md                    - Comprehensive project documentation
+GITHUB_SETUP.md             - Step-by-step GitHub & deployment instructions
+QUICKSTART.md               - Quick reference guide
+digitisation-dashboard.jsx   - Backup of the complete component (same as src/App.jsx)
+
+CI/CD (Optional)
+-----------------
+.github/workflows/build.yml  - GitHub Actions workflow (auto-build on push)
+
+SETUP INSTRUCTIONS
+==================
+
+1. Local Development:
+   npm install
+   npm run dev
+   → Opens http://localhost:3000
+
+2. Push to GitHub:
+   See GITHUB_SETUP.md for detailed instructions
+
+3. Deploy to Vercel:
+   Follow the "Deploy to Vercel" section in GITHUB_SETUP.md
+
+DEFAULT CONTENTS
+===============
+
+Equipment:
+- VHS / DVD Digitisation (Blackmagic ATEM Mini Pro ISO + LG 3850R-Z243R)
+- Tascam CD-A580 (audio cassettes & CDs)
+
+Workflows:
+- Convert VHS home movies
+- Save audio cassette recordings
+- Copy audio CDs to USB
+- Copy home-made DVDs
+- Create a family history archive
+
+Languages (14):
+- English, Chinese (Simplified), Chinese (Traditional)
+- Arabic, Greek, Korean, Vietnamese, Italian
+- Hindi, Filipino, Spanish, Nepali, Portuguese
+
+Features:
+- Welcome screen with copyright acknowledgement
+- Station rules & liability information
+- Australian Copyright Act 1968 format shifting rules
+- AI-powered translation via Anthropic API
+- Embedded station photos (VHS setup, keypad controls)
+
+CUSTOMIZATION
+=============
+
+To modify content, edit src/App.jsx:
+
+1. Station rules → WelcomeScreen component, Section "Station Rules"
+2. Copyright info → WelcomeScreen component, Section "Copyright and Legal Requirements"
+3. Equipment → MACHINES constant
+4. Workflows → WORKFLOWS constant
+5. Translations → LANGUAGES constant
+
+Colors and styling are defined in the T (tokens) object at the top of src/App.jsx.
+
+DEPLOYMENT OPTIONS
+==================
+
+- Vercel (easiest, free tier available)
+- GitHub Pages (static hosting)
+- Docker (for custom hosting)
+- Any Node.js host (npm run build produces static files in dist/)
+
+SUPPORT
+=======
+
+See README.md for feature overview and architecture details.
+See GITHUB_SETUP.md for step-by-step GitHub and deployment instructions.
+See QUICKSTART.md for common commands.
+
